@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">الساعة</string>
+
+    <!-- Navigation tabs -->
+    <string name="tab_clock">الساعة</string>
+    <string name="tab_alarm">المنبه</string>
+    <string name="tab_timer">المؤقت</string>
+    <string name="tab_stopwatch">الإيقاف</string>
+
+    <!-- Clock screen -->
+    <string name="clock_mode_analog">تناظري</string>
+    <string name="clock_mode_digital">رقمي</string>
+    <string name="clock_nightstand">وضع السرير</string>
+    <string name="clock_format_24h">24 ساعة</string>
+    <string name="clock_format_12h">12 ساعة</string>
+    <string name="clock_settings">إعدادات العرض</string>
+    <string name="clock_theme_dark">المظهر الداكن</string>
+    <string name="clock_theme_light">المظهر الفاتح</string>
+    <string name="clock_next_alarm_title">المنبه القادم</string>
+    <string name="clock_no_active_alarm">لا يوجد منبه مفعّل حالياً</string>
+    <string name="clock_add_alarm_cta">إضافة منبه</string>
+    <string name="clock_world_title">الساعة العالمية</string>
+    <string name="clock_add_city">إضافة مدينة</string>
+    <string name="clock_remove_city">حذف المدينة</string>
+    <string name="clock_search_city_hint">ابحث عن مدينة أو دولة...</string>
+    <string name="clock_world_empty">اضغط على إضافة مدينة لمتابعة التوقيت حول العالم</string>
+    <string name="clock_same_time">نفس التوقيت</string>
+    <string name="clock_today">اليوم</string>
+    <string name="clock_tomorrow">غداً</string>
+    <string name="clock_yesterday">أمس</string>
+    <string name="clock_exit_nightstand">اضغط في أي مكان للخروج من وضع السرير</string>
+    <string name="am_label">ص</string>
+    <string name="pm_label">م</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_title">المنبهات</string>
+    <string name="alarm_new">منبه جديد</string>
+    <string name="alarm_edit">تعديل المنبه</string>
+    <string name="alarm_delete">حذف</string>
+    <string name="alarm_save">حفظ</string>
+    <string name="alarm_cancel">إلغاء</string>
+    <string name="alarm_label_hint">التسمية (مثال: العمل، الفجر)</string>
+    <string name="alarm_repeat">التكرار</string>
+    <string name="alarm_once">مرة واحدة</string>
+    <string name="alarm_daily">يومياً</string>
+    <string name="alarm_workdays">أيام العمل</string>
+    <string name="alarm_sound">النغمة</string>
+    <string name="alarm_default_sound">النغمة الافتراضية</string>
+    <string name="alarm_vibrate">الاهتزاز</string>
+    <string name="alarm_snooze_duration">مدة الغفوة</string>
+    <string name="alarm_minutes_short">%1$d د</string>
+    <string name="alarm_empty_title">لا توجد منبهات بعد</string>
+    <string name="alarm_empty_subtitle">اضغط على زر + لضبط أول منبه وتنظيم يومك بدقة</string>
+    <string name="alarm_test_ring">تجربة الرنين</string>
+    <string name="alarm_ringing_title">حان وقت المنبه</string>
+    <string name="alarm_dismiss">إيقاف</string>
+    <string name="alarm_snooze">غفوة</string>
+    <string name="alarm_snooze_for">غفوة %1$d دقائق</string>
+    <string name="alarm_scheduled_toast">سيعمل المنبه بعد %1$s</string>
+    <string name="alarm_disabled_toast">تم إيقاف المنبه</string>
+    <string name="alarm_deleted_toast">تم حذف المنبه</string>
+    <string name="alarm_permission_title">تفعيل إشعارات المنبه</string>
+    <string name="alarm_permission_desc">اسمح بالإشعارات لتظهر شاشة المنبه بوضوح عند وقت الرنين حتى لو كان الهاتف مغلقاً.</string>
+    <string name="alarm_permission_allow">سماح</string>
+    <string name="alarm_exact_permission_title">السماح بالمنبهات الدقيقة</string>
+    <string name="alarm_exact_permission_desc">فعّل إذن المنبهات الدقيقة من الإعدادات لضمان الرنين في الثانية المحددة.</string>
+    <string name="alarm_open_settings">فتح الإعدادات</string>
+    <string name="alarm_channel_name">المنبهات</string>
+    <string name="alarm_channel_desc">إشعارات رنين المنبه والمؤقت</string>
+    <string name="alarm_default_label">منبه</string>
+    <string name="alarm_suggestion_work">العمل</string>
+    <string name="alarm_suggestion_dawn">صلاة الفجر</string>
+    <string name="alarm_suggestion_study">الدراسة</string>
+    <string name="alarm_suggestion_sport">رياضة</string>
+    <string name="alarm_suggestion_meds">الدواء</string>
+    <string name="alarm_snoozed_status">تم تأجيل المنبه حتى %1$s</string>
+    <string name="alarm_pick_sound">اختر نغمة المنبه</string>
+    <string name="alarm_use_dial">القرص</string>
+    <string name="alarm_use_input">إدخال</string>
+
+    <!-- Day names -->
+    <string name="day_sun_short">ح</string>
+    <string name="day_mon_short">ن</string>
+    <string name="day_tue_short">ث</string>
+    <string name="day_wed_short">ر</string>
+    <string name="day_thu_short">خ</string>
+    <string name="day_fri_short">ج</string>
+    <string name="day_sat_short">س</string>
+
+    <!-- Timer screen -->
+    <string name="timer_title">المؤقت</string>
+    <string name="timer_hours">ساعات</string>
+    <string name="timer_minutes">دقائق</string>
+    <string name="timer_seconds">ثواني</string>
+    <string name="timer_start">ابدأ</string>
+    <string name="timer_pause">إيقاف مؤقت</string>
+    <string name="timer_resume">استئناف</string>
+    <string name="timer_reset">إعادة ضبط</string>
+    <string name="timer_add_minute">+1 د</string>
+    <string name="timer_finished_title">انتهى المؤقت!</string>
+    <string name="timer_presets">أوقات سريعة</string>
+
+    <!-- Stopwatch screen -->
+    <string name="stopwatch_title">ساعة الإيقاف</string>
+    <string name="stopwatch_start">ابدأ</string>
+    <string name="stopwatch_pause">إيقاف</string>
+    <string name="stopwatch_resume">استئناف</string>
+    <string name="stopwatch_reset">إعادة</string>
+    <string name="stopwatch_lap">دورة</string>
+    <string name="stopwatch_laps_header">الدورات المسجّلة</string>
+    <string name="stopwatch_lap_number">الدورة</string>
+    <string name="stopwatch_lap_split">الفرق</string>
+    <string name="stopwatch_lap_total">الإجمالي</string>
+    <string name="stopwatch_fastest">الأسرع</string>
+    <string name="stopwatch_slowest">الأبطأ</string>
+    <string name="stopwatch_empty_laps">اضغط على «دورة» أثناء العد لتسجيل الأوقات المرحلية</string>
+
+    <!-- General accessibility -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_toggle_alarm">تبديل حالة المنبه</string>
+    <string name="cd_analog_clock">ساعة تناظرية حية</string>
+    <string name="cd_timer_ring">حلقة تقدم المؤقت</string>
+    <string name="cd_stopwatch_ring">حلقة عداد ساعة الإيقاف</string>
+    <string name="cd_increase">زيادة</string>
+    <string name="cd_decrease">إنقاص</string>
+    <string name="cd_theme_toggle">تبديل المظهر</string>
+    <string name="cd_preview_sound">معاينة النغمة</string>
+</resources>
